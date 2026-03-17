@@ -1,0 +1,14 @@
+[project]
+name = "face-attencde-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "face-recognition>=1.3.0",
+    "numpy>=2.4.3",
+    "opencv-python>=4.13.0.92",
+    "pandas>=3.0.1",
+    "pyqt6>=6.10.2",
+    "setuptools==65.5.0",
+]
